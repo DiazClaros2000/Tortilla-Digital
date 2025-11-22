@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "498037161519",
+    "project_id": "miappmovil2",
+    "storage_bucket": "miappmovil2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498037161519:android:efc2c6013d4e12f933d0da",
+        "android_client_info": {
+          "package_name": "com.example.firebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "498037161519-2cvorupkla6bbp9avg2qphek9fct0a86.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMlFEX-2OnOihwSkShaakyhPteduy9YeI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "498037161519-2cvorupkla6bbp9avg2qphek9fct0a86.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498037161519:android:bfbe4258c5b65e1f33d0da",
+        "android_client_info": {
+          "package_name": "com.example.tortilla_digital"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "498037161519-tuftjo412p7b54ricqojkghpjlm764o8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.tortilla_digital",
+            "certificate_hash": "adbcc330103542275add0d12f5beecc0bf035a4e"
+          }
+        },
+        {
+          "client_id": "498037161519-2cvorupkla6bbp9avg2qphek9fct0a86.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMlFEX-2OnOihwSkShaakyhPteduy9YeI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "498037161519-2cvorupkla6bbp9avg2qphek9fct0a86.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
